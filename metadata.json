@@ -1,0 +1,5 @@
+{
+  "name": "Comparador de Preços 2.0",
+  "description": "An advanced system to upload price lists from multiple distributors in various formats (CSV, Excel, PDF, Images with OCR), map columns intelligently, compare product prices, and export professionally formatted reports to Excel.",
+  "requestFramePermissions": []
+}
